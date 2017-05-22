@@ -1,0 +1,1 @@
+This is the name used by FHIR to describe the test relationships. It consists of panels, observations, components and measure ranges. 
